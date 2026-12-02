@@ -148,7 +148,7 @@ export default function RegisterPage() {
                   Wholesale Registration
                 </h1>
                 <p className="text-xs text-white/50 mt-1 leading-relaxed">
-                  Submit your details below to create your wholesale B2B account.
+                  We review every application before approving a wholesale account. This can take <strong>up to 72 hours</strong>.
                 </p>
               </div>
 
