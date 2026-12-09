@@ -103,7 +103,7 @@ assert.equal(mapped.options.length, 1, "unknown stock stays visible for confirma
 assert.equal(mapped.options[0].stockQuantity, null);
 assert.ok(pricing.orderQuantityError(mapped.options[0], 1));
 assert.equal(pricing.orderableStockQuantity({ stockQuantity: -2, weightGrams: 100 }), 0);
-assert.equal(map(product("Katukina", "Tsunu"), [variation(20, 15)]).catalogVisible, false);
+assert.equal(map({ ...product("Katukina", "Tsunu"), sku: "RAKA05", stock_status: "outofstock" }, []).catalogVisible, true);
 assert.equal(map(product("Huni Kuin", "Tsunu"), [variation(20, 0)]).catalogVisible, false);
 assert.equal(map(product("Nukini", "Tsunu"), [variation(20, 0)]).options.length, 1, "another tribe is unaffected");
 assert.equal(map(product("Kuntanawa", "Jatobá Extra"), [variation(20, 10)]).lifecycle, "active", "similar names do not match");
@@ -120,7 +120,7 @@ assert.equal(map(product("Nukini", "Cravinho"), [variation(20, 0)]).options[0].a
 const auditedListings = [
   [5718, "Caboclo - Amazon Green Rapeh", "Caboclo", "phase-out"],
   [3401, "Katukina - Caneleiro Rapeh", "Katukina", "removed"],
-  [3430, "Katukina - Tsunu Rapeh", "Katukina", "removed"],
+  [3430, "Katukina - Tsunu Rapeh", "Katukina", "active"],
   [3252, "Huni Kuin - Emburana Rapeh", "Huni Kuin", "phase-out"],
   [3279, "Huni Kuin - Iban Rapeh", "Huni Kuin", "phase-out"],
   [3280, "Huni Kuin - Mulateiro Rapeh", "Huni Kuin", "phase-out"],

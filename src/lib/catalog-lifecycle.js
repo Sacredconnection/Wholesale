@@ -12,7 +12,7 @@ const PHASE_OUT = {
   kuntanawa: ["aia", "canela de velho", "copaiba", "jatoba", "kapaxamba", "samauma flower"],
   yawanawa: ["pai nani", "waxy"],
 };
-const REMOVE = { katukina: ["caneleiro", "tsunu"], yawanawa: ["chief"] };
+const REMOVE = { katukina: ["caneleiro"], yawanawa: ["chief"] };
 const MADE_TO_ORDER = { "huni kuin": ["cumaru de cheiro"], nukini: ["cravinho"] };
 // Starred entries from the corrections PDF, matched uniquely in the read-only
 // WooCommerce audit on 2026-10-13. Require both listing ID and exact origin/name.
